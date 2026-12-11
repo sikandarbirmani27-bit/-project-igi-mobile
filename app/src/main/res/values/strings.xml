@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Project IGI</string>
+    <string name="subtitle_im_going_in">I\'M GOING IN — TACTICAL MOBILE OPS</string>
+    <string name="operative_callsign">OPERATIVE: DAVID JONES</string>
+    <string name="comms_handler">HANDLER: ANYA</string>
+    <string name="btn_deploy">DEPLOY MISSION</string>
+    <string name="btn_continue">CONTINUE CAMPAIGN</string>
+    <string name="btn_missions">OPERATIONS</string>
+    <string name="btn_settings">TACTICAL SETTINGS</string>
+    <string name="btn_resume">RESUME OPS</string>
+    <string name="btn_restart">RESTART MISSION</string>
+    <string name="btn_abort">ABORT TO HQ</string>
+    <string name="hud_alarm_active">BASE ALARM TRIGGERED</string>
+    <string name="hud_stealth_clear">STATUS: UNDETECTED</string>
+    <string name="hud_map_title">SATELLITE TACTICAL MAP</string>
+</resources>

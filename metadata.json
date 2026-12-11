@@ -1,0 +1,6 @@
+{
+  "name": "Project IGI",
+  "description": "Mobile tactical stealth first-person shooter inspired by Project IGI 1 with 3D missions, surveillance cameras, alarm hacking, sniper scopes, and satellite radar map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
